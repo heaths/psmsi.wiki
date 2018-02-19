@@ -56,7 +56,7 @@ This will also remove any patches applied to those products.
 ## Installing all advertised features on a machine<a name="advertised"></a>
 In an old - but still relevant - [blog post](http://bit.ly/19YAzGv) I described the conditions, problems, and [resolution](http://bit.ly/1b87Z3w) of how features can be incidentally advertised. Here is an example using these cmdlets to fix the problem [instead](Why) of Windows Script referenced in the solution.
 
-**Note: **Some products actually use advertisement as a supported feature (e.g. Microsoft Office) but running a command like the following would fix both incidentally advertised features and merely install advertised features even if intended.
+> *Note*: Some products actually use advertisement as a supported feature (e.g. Microsoft Office) but running a command like the following would fix both incidentally advertised features and merely install advertised features even if intended.
 
 ```powershell
 get-msiproductinfo | get-msifeatureinfo | where { $_.State -eq "Advertised" } | group ProductCode | select @{l="ProductCode"; e={$_.Name`, @{l="CommandLine"; e={"ADDLOCAL=$(($_.Group | select -expand Name) -join ',')"` | foreach { $_ | install-msiproduct -properties $_.CommandLine }
