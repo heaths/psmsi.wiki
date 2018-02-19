@@ -17,13 +17,13 @@ get-msiproductinfo -context machine
 You can always pipe output from these cmdlets to `where-object`:
 
 ```powershell
-get-msiproductinfo | where { $_.ProductName -like "**Visual Studio**" -and $_.ProductVersion -gt "10.0" }
+get-msiproductinfo | where { $_.ProductName -like "*Visual Studio*" -and $_.ProductVersion -gt "10.0" }
 ```
 
 However, to match a ProductName to a pattern you can use the `-name` parameter:
 
 ```powershell
-get-msiproductinfo -name "**Visual Studio**" | where { $_.ProductVersion -gt "10.0" }
+get-msiproductinfo -name "*Visual Studio*" | where { $_.ProductVersion -gt "10.0" }
 ```
 ## <a name="patches"></a>All patches applied to a product
 You can view all patches installed for all products like so:
