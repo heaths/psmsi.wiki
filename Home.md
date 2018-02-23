@@ -1,5 +1,8 @@
 Exposes Windows Installer functionality to PowerShell, providing means to query installed product and patch information and to query views on packages.
 
+## Install
+Find out how you can [[install]] this module, or continue below to explore commands and examples.
+
 ## Commands
 * [[Add-MSISource]]               
 * [[Clear-MSISource]]             
