@@ -26,3 +26,8 @@ Update-Module MSI -Force
 ```
 
 As with `Install-Module`, you can upgrade to prerelease versions by also passing `AllowPrerelease`.
+
+## Legacy
+Before PackageManagement, the easiest way to install the module was the _psmsi.msi_ available from the [releases](https://github.com/heaths/psmsi/releases) page. You can install and upgrade the product using this Windows Installer package, but it only supports Windows PowerShell (not PowerShell Core), and when installed for all users makes changes to the `$env:PSModulePath` which other packages may modify and break.
+
+This package is not recommended and may be removed for future versions of this module.
