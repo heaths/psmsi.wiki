@@ -38,7 +38,7 @@ test-msiproduct product.msi -add custom.cub -nodefault
 
 You can include and exclude custom ICEs just like with default ICEs.
 ## Validating a product with patches applied<a name="patch"></a>
-There's no supported way to run ICEs on the changes a patch would make. The applicable transforms have to be applied to a product, so the `test-msiproduct` cmdlets supports just that. What special about cmdlets is that it applies patches in authored sequence order if using Windows Installer 3.0-style patches (i.e. with an `MsiPatchSequence` table in this case).
+There's no supported way in the Windows Installer SDK to run ICEs on the changes a patch would make. The applicable transforms have to be applied to a product, so the `test-msiproduct` cmdlet supports that. What special about this cmdlet is that it applies patches in authored sequence order if using Windows Installer 3.0-style patches (i.e. with an `MsiPatchSequence` table in this case).
 
 You can also specify any arbitrary transforms, which are applied in specified order.
 
